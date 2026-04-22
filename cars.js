@@ -5,50 +5,50 @@ let cars = [
         name: "Cabriolet",
         type: "Car",
         make: "Ford",
-        img: ""
+        img: "ford.jpg"
     },
     {
         name: "Vura",
         type: "Hatchback",
         make: "VW",
-        img: ""
+        img: "vw.jpg"
     },
     {
         name: "Gusheshe",
         type: "Sedan",
         make: "BMW",
-        img: ""
+        img: "bmw.jpg"
     },
     {
         name: "Fortuner",
         type: "SUV",
         make: "Toyota",
-        img: ""
+        img: "toyota.jpg"
     },
     {
         name: "X-Class",
         type: "Van",
         make: "Mercedes",
-        img: ""
+        img: "mercedes.jpg"
     },
     {
         name: "A4-RSI",
         type: "Wagon",
         make: "Audi",
-        img: ""
+        img: "audi.jpg"
 
     },
     {
         name: "1400",
         type: "Van",
         make: "Nissan",
-        img: ""
+        img: "nissan.jpg"
     },
     {
         name: "Go",
         type: "Sedan",
         make: "Datsun",
-        img: ""
+        img: "datsun.jpg"
     }
 
 
